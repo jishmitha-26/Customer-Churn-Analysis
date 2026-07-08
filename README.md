@@ -29,8 +29,8 @@ This project is an interactive Customer Churn Analysis Dashboard developed using
 Telco Customer Churn Dataset
 
 ## 📷 Dashboard Preview
-Upload your dashboard screenshot (`dashboard.png`) to this repository. It will appear here after you add the image.
 
+![Dashboard Preview](Screenshot%2002.png)
 ## 📌 Internship
 Future Interns – Data Science & Analytics Internship (Task 2)
 
